@@ -6,8 +6,6 @@
 // Goal: ...
 // Dependency: ...
 
-// Kernel Version: 7.3.11-300.fc45.x86_64
-
 // rustc 1.103.0-nightly (543beefeb 2026-12-28)
 // binary: rustc
 // commit-hash: 543beefebe9b92570125380e9bdbdd8b0cf55ad1
@@ -29,7 +27,5 @@
 fn main() {
     println!("\n");
 
-    let name = String::from("");
-    
     println!("\nThe End ...\n");
 }
