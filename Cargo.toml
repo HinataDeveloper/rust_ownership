@@ -1,5 +1,5 @@
 [package]
-name = "ownership"
+name = "rust_ownership"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.103"
@@ -28,5 +28,5 @@ clone_on_ref_ptr = "warn"
 [dependencies]
 
 [[bin]]
-name = "ownership"
+name = "rust-ownership"
 path = "src/main.rs"
